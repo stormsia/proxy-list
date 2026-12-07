@@ -44,7 +44,7 @@
     <circle cx="6" cy="6" r="5" fill="#10b981" class="pulse" />
     <text x="20" y="10" class="badge-txt">HYDRA POOL TELEMETRY • 24/7 ACTIVE</text>
     <text x="0" y="38" class="title">Live Node Fleet Metrics</text>
-    <text x="792" y="10" text-anchor="end" class="sub">Updated: 2026-12-07 23:58 UTC</text>
+    <text x="792" y="10" text-anchor="end" class="sub">Updated: 2026-12-07 23:59 UTC</text>
     <text x="792" y="38" text-anchor="end" class="metric-val mono" fill="#38bdf8">356 <tspan font-size="12" fill="#64748b">VERIFIED NODES</tspan></text>
   </g>
 
@@ -96,14 +96,14 @@
     <!-- Anonymous Bar -->
     <text x="16" y="69" class="metric-lbl">Anonymous</text>
     <rect x="100" y="61" width="145.0" height="8" rx="4" fill="#1e293b" />
-    <rect x="100" y="61" width="73.3" height="8" rx="4" fill="#38bdf8" />
-    <text x="368" y="69" text-anchor="end" class="mono sub" fill="#e2e8f0">180 (50.6%)</text>
+    <rect x="100" y="61" width="73.7" height="8" rx="4" fill="#38bdf8" />
+    <text x="368" y="69" text-anchor="end" class="mono sub" fill="#e2e8f0">181 (50.8%)</text>
 
     <!-- Transparent Bar -->
     <text x="16" y="91" class="metric-lbl">Transparent</text>
     <rect x="100" y="83" width="145.0" height="8" rx="4" fill="#1e293b" />
-    <rect x="100" y="83" width="0.4" height="8" rx="4" fill="#f59e0b" />
-    <text x="368" y="91" text-anchor="end" class="mono sub" fill="#e2e8f0">1 (0.3%)</text>
+    <rect x="100" y="83" width="0.0" height="8" rx="4" fill="#f59e0b" />
+    <text x="368" y="91" text-anchor="end" class="mono sub" fill="#e2e8f0">0 (0.0%)</text>
 
     <!-- HTTPS Connect Support -->
     <line x1="16" y1="103" x2="368" y2="103" stroke="#1e293b" stroke-width="1" />
@@ -153,36 +153,36 @@
         <text x="0" y="12" class="mono metric-val" font-size="12">US</text>
         <rect x="28" y="3" width="65" height="8" rx="4" fill="#1e293b" />
         <rect x="28" y="3" width="60.0" height="8" rx="4" fill="url(#bar-green)" />
-        <text x="164" y="11" text-anchor="end" class="mono sub">61</text>
+        <text x="164" y="11" text-anchor="end" class="mono sub">60</text>
       </g>
       <g transform="translate(0, 26)">
         <text x="0" y="12" class="mono metric-val" font-size="12">CH</text>
         <rect x="28" y="3" width="65" height="8" rx="4" fill="#1e293b" />
-        <rect x="28" y="3" width="40.3" height="8" rx="4" fill="url(#bar-green)" />
+        <rect x="28" y="3" width="41.0" height="8" rx="4" fill="url(#bar-green)" />
         <text x="164" y="11" text-anchor="end" class="mono sub">41</text>
       </g>
       <g transform="translate(0, 52)">
         <text x="0" y="12" class="mono metric-val" font-size="12">ZW</text>
         <rect x="28" y="3" width="65" height="8" rx="4" fill="#1e293b" />
-        <rect x="28" y="3" width="26.6" height="8" rx="4" fill="url(#bar-green)" />
+        <rect x="28" y="3" width="27.0" height="8" rx="4" fill="url(#bar-green)" />
         <text x="164" y="11" text-anchor="end" class="mono sub">27</text>
       </g>
       <g transform="translate(180, 0)">
         <text x="0" y="12" class="mono metric-val" font-size="12">AU</text>
         <rect x="28" y="3" width="65" height="8" rx="4" fill="#1e293b" />
-        <rect x="28" y="3" width="20.7" height="8" rx="4" fill="url(#bar-green)" />
+        <rect x="28" y="3" width="21.0" height="8" rx="4" fill="url(#bar-green)" />
         <text x="164" y="11" text-anchor="end" class="mono sub">21</text>
       </g>
       <g transform="translate(180, 26)">
         <text x="0" y="12" class="mono metric-val" font-size="12">ZA</text>
         <rect x="28" y="3" width="65" height="8" rx="4" fill="#1e293b" />
-        <rect x="28" y="3" width="17.7" height="8" rx="4" fill="url(#bar-green)" />
+        <rect x="28" y="3" width="18.0" height="8" rx="4" fill="url(#bar-green)" />
         <text x="164" y="11" text-anchor="end" class="mono sub">18</text>
       </g>
       <g transform="translate(180, 52)">
         <text x="0" y="12" class="mono metric-val" font-size="12">DE</text>
         <rect x="28" y="3" width="65" height="8" rx="4" fill="#1e293b" />
-        <rect x="28" y="3" width="15.7" height="8" rx="4" fill="url(#bar-green)" />
+        <rect x="28" y="3" width="16.0" height="8" rx="4" fill="url(#bar-green)" />
         <text x="164" y="11" text-anchor="end" class="mono sub">16</text>
       </g>
     </g>

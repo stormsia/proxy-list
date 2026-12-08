@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--08%2022%3A42%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--08%2022%3A43%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Цикл%20обновления-Каждую%20минуту-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1796769740" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1796769808" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,7 +71,7 @@ xychart-beta
     title "Распределение задержки RTT по активным нодам"
     x-axis ["< 2с (Быстрые)", "2с - 5с (Норма)", "5с - 10с (Высокая)", "> 10с (Очередь)"]
     y-axis "Количество нод" 0 --> 350
-    bar [270, 61, 54, 26]
+    bar [269, 61, 54, 27]
 ```
 
 ### Топ географических локаций
@@ -81,7 +81,7 @@ xychart-beta
 | **Япония** | `JP` | `█░░░░░░░░░░░░░░░░░` 7.8% | 32 | HTTP, SOCKS5 |
 | **Зимбабве** | `ZW` | `█░░░░░░░░░░░░░░░░░` 7.3% | 30 | HTTP |
 | **Сингапур** | `SG` | `█░░░░░░░░░░░░░░░░░` 5.8% | 24 | HTTP, SOCKS5 |
-| **Великобритания** | `GB` | `█░░░░░░░░░░░░░░░░░` 5.6% | 23 | HTTP, SOCKS5 |
+| **Великобритания** | `GB` | `█░░░░░░░░░░░░░░░░░` 5.4% | 22 | HTTP, SOCKS5 |
 | **Канада** | `CA` | `█░░░░░░░░░░░░░░░░░` 4.9% | 20 | HTTP |
 </details>
 

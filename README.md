@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--11%2011%3A44%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--11%2011%3A45%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Update%20Cycle-Every%20Minute-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@ All proxies in this repository are actively audited and validated by [**Hydra**]
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1796989460" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1796989537" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -79,7 +79,7 @@ xychart-beta
 | :--- | :---: | :--- | :---: | :--- |
 | **United States** | `US` | `███░░░░░░░░░░░░░░░` 14.4% | 115 | HTTP, SOCKS5 |
 | **Singapore** | `SG` | `██░░░░░░░░░░░░░░░░` 8.9% | 71 | HTTP, SOCKS5 |
-| **Canada** | `CA` | `█░░░░░░░░░░░░░░░░░` 6.6% | 53 | HTTP, SOCKS5 |
+| **Canada** | `CA` | `█░░░░░░░░░░░░░░░░░` 6.5% | 52 | HTTP, SOCKS5 |
 | **Israel** | `IL` | `█░░░░░░░░░░░░░░░░░` 6.1% | 49 | HTTP |
 | **Spain** | `ES` | `█░░░░░░░░░░░░░░░░░` 5.8% | 46 | HTTP, SOCKS5 |
 | **Japan** | `JP` | `█░░░░░░░░░░░░░░░░░` 5.3% | 42 | HTTP, SOCKS5 |

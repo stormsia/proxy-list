@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--11%2021%3A56%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--11%2022%3A06%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/更新周期-每分钟-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797026175" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797026783" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,18 +71,18 @@ xychart-beta
     title "活跃节点往返时间 (RTT) 分布"
     x-axis ["< 2秒 (极速)", "2秒 - 5秒 (正常)", "5秒 - 10秒 (较慢)", "> 10秒 (排队)"]
     y-axis "节点数量" 0 --> 350
-    bar [293, 189, 159, 195]
+    bar [290, 189, 159, 198]
 ```
 
 ### 主要地理来源
 | 国家/地区 | 代码 | 占比 | 节点数 | 支持协议 |
 | :--- | :---: | :--- | :---: | :--- |
 | **美国** | `US` | `██░░░░░░░░░░░░░░░░` 9.7% | 81 | HTTP, SOCKS5 |
-| **加拿大** | `CA` | `█░░░░░░░░░░░░░░░░░` 7.7% | 64 | HTTP, SOCKS5 |
-| **西班牙** | `ES` | `█░░░░░░░░░░░░░░░░░` 6.5% | 54 | HTTP, SOCKS5 |
+| **加拿大** | `CA` | `█░░░░░░░░░░░░░░░░░` 7.5% | 63 | HTTP, SOCKS5 |
+| **西班牙** | `ES` | `█░░░░░░░░░░░░░░░░░` 6.6% | 55 | HTTP, SOCKS5 |
 | **印度** | `IN` | `█░░░░░░░░░░░░░░░░░` 6.2% | 52 | HTTP, SOCKS5 |
-| **新加坡** | `SG` | `█░░░░░░░░░░░░░░░░░` 5.7% | 48 | HTTP |
-| **巴西** | `BR` | `█░░░░░░░░░░░░░░░░░` 5.4% | 45 | HTTP, SOCKS5 |
+| **新加坡** | `SG` | `█░░░░░░░░░░░░░░░░░` 5.9% | 49 | HTTP |
+| **巴西** | `BR` | `█░░░░░░░░░░░░░░░░░` 5.3% | 44 | HTTP, SOCKS5 |
 </details>
 
 ---

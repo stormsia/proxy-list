@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13%2009%3A47%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13%2009%3A48%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Цикл%20обновления-Каждую%20минуту-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797155249" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797155316" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,18 +71,18 @@ xychart-beta
     title "Распределение задержки RTT по активным нодам"
     x-axis ["< 2с (Быстрые)", "2с - 5с (Норма)", "5с - 10с (Высокая)", "> 10с (Очередь)"]
     y-axis "Количество нод" 0 --> 400
-    bar [8, 61, 313, 146]
+    bar [7, 47, 316, 158]
 ```
 
 ### Топ географических локаций
 | Страна | Код | Доля | Ноды | Основные протоколы |
 | :--- | :---: | :--- | :---: | :--- |
 | **Соединенные Штаты** | `US` | `███░░░░░░░░░░░░░░░` 16.3% | 86 | HTTP, SOCKS5 |
-| **Индия** | `IN` | `██░░░░░░░░░░░░░░░░` 8.5% | 45 | HTTP, SOCKS5 |
-| **Канада** | `CA` | `█░░░░░░░░░░░░░░░░░` 7.6% | 40 | HTTP |
-| **Нидерланды** | `NL` | `█░░░░░░░░░░░░░░░░░` 7.4% | 39 | HTTP |
-| **Зимбабве** | `ZW` | `█░░░░░░░░░░░░░░░░░` 5.9% | 31 | HTTP |
-| **Сингапур** | `SG` | `█░░░░░░░░░░░░░░░░░` 5.1% | 27 | HTTP |
+| **Индия** | `IN` | `██░░░░░░░░░░░░░░░░` 9.1% | 48 | HTTP, SOCKS5 |
+| **Канада** | `CA` | `█░░░░░░░░░░░░░░░░░` 8.1% | 43 | HTTP |
+| **Зимбабве** | `ZW` | `█░░░░░░░░░░░░░░░░░` 5.7% | 30 | HTTP |
+| **Испания** | `ES` | `█░░░░░░░░░░░░░░░░░` 5.5% | 29 | HTTP |
+| **Япония** | `JP` | `█░░░░░░░░░░░░░░░░░` 5.1% | 27 | HTTP |
 </details>
 
 ---
@@ -95,7 +95,7 @@ xychart-beta
 | :--- | :---: | :---: | :--- | :--- | :---: | :---: |
 | **🌐 HTTP / HTTPS** | `URI` | `504 nodes` | `http://63.180.203.233:27474` | Веб-скрейперы, cURL, REST API | [**Скачать RAW**](https://raw.githubusercontent.com/stormsia/proxy-list/main/http.txt) | [`http.txt`](http.txt) |
 | **🛡️ SOCKS4** | `URI` | `0 nodes` | `socks4://host:port` | Маршрутизация TCP, обход фаерволов | [**Скачать RAW**](https://raw.githubusercontent.com/stormsia/proxy-list/main/socks4.txt) | [`socks4.txt`](socks4.txt) |
-| **🔒 SOCKS5** | `URI` | `24 nodes` | `socks5://95.104.243.66:1080` | Клиенты высокой анонимности, UDP/TCP туннелирование | [**Скачать RAW**](https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt) | [`socks5.txt`](socks5.txt) |
+| **🔒 SOCKS5** | `URI` | `24 nodes` | `socks5://91.107.179.68:10809` | Клиенты высокой анонимности, UDP/TCP туннелирование | [**Скачать RAW**](https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt) | [`socks5.txt`](socks5.txt) |
 | **📦 All Combined** | `URI` | `528 nodes` | `protocol://host:port` | Ротаторы прокси, универсальные пулы | [**Скачать RAW**](https://raw.githubusercontent.com/stormsia/proxy-list/main/working_proxies.txt) | [`working_proxies.txt`](working_proxies.txt) |
 | **🗺️ Enriched Telemetry** | `JSON` | `528 objects` | `[{"ip":"...","country":"DE",...}]` | Гео-маршрутизация, фильтрация по ASN и задержке | [**Скачать RAW**](https://raw.githubusercontent.com/stormsia/proxy-list/main/data/proxies.json) | [`data/proxies.json`](data/proxies.json) |
 

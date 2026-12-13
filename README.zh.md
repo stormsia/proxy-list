@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13%2009%3A47%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13%2009%3A48%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/更新周期-每分钟-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797155249" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797155316" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,18 +71,18 @@ xychart-beta
     title "活跃节点往返时间 (RTT) 分布"
     x-axis ["< 2秒 (极速)", "2秒 - 5秒 (正常)", "5秒 - 10秒 (较慢)", "> 10秒 (排队)"]
     y-axis "节点数量" 0 --> 400
-    bar [8, 61, 313, 146]
+    bar [7, 47, 316, 158]
 ```
 
 ### 主要地理来源
 | 国家/地区 | 代码 | 占比 | 节点数 | 支持协议 |
 | :--- | :---: | :--- | :---: | :--- |
 | **美国** | `US` | `███░░░░░░░░░░░░░░░` 16.3% | 86 | HTTP, SOCKS5 |
-| **印度** | `IN` | `██░░░░░░░░░░░░░░░░` 8.5% | 45 | HTTP, SOCKS5 |
-| **加拿大** | `CA` | `█░░░░░░░░░░░░░░░░░` 7.6% | 40 | HTTP |
-| **荷兰** | `NL` | `█░░░░░░░░░░░░░░░░░` 7.4% | 39 | HTTP |
-| **津巴布韦** | `ZW` | `█░░░░░░░░░░░░░░░░░` 5.9% | 31 | HTTP |
-| **新加坡** | `SG` | `█░░░░░░░░░░░░░░░░░` 5.1% | 27 | HTTP |
+| **印度** | `IN` | `██░░░░░░░░░░░░░░░░` 9.1% | 48 | HTTP, SOCKS5 |
+| **加拿大** | `CA` | `█░░░░░░░░░░░░░░░░░` 8.1% | 43 | HTTP |
+| **津巴布韦** | `ZW` | `█░░░░░░░░░░░░░░░░░` 5.7% | 30 | HTTP |
+| **西班牙** | `ES` | `█░░░░░░░░░░░░░░░░░` 5.5% | 29 | HTTP |
+| **日本** | `JP` | `█░░░░░░░░░░░░░░░░░` 5.1% | 27 | HTTP |
 </details>
 
 ---
@@ -95,7 +95,7 @@ xychart-beta
 | :--- | :---: | :---: | :--- | :--- | :---: | :---: |
 | **🌐 HTTP / HTTPS** | `URI` | `504 nodes` | `http://63.180.203.233:27474` | 网络爬虫、标准 cURL、REST API | [**下载纯文本**](https://raw.githubusercontent.com/stormsia/proxy-list/main/http.txt) | [`http.txt`](http.txt) |
 | **🛡️ SOCKS4** | `URI` | `0 nodes` | `socks4://host:port` | TCP 流路由、防火墙穿透 | [**下载纯文本**](https://raw.githubusercontent.com/stormsia/proxy-list/main/socks4.txt) | [`socks4.txt`](socks4.txt) |
-| **🔒 SOCKS5** | `URI` | `24 nodes` | `socks5://95.104.243.66:1080` | 高匿名客户端、UDP/TCP 隧道 | [**下载纯文本**](https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt) | [`socks5.txt`](socks5.txt) |
+| **🔒 SOCKS5** | `URI` | `24 nodes` | `socks5://91.107.179.68:10809` | 高匿名客户端、UDP/TCP 隧道 | [**下载纯文本**](https://raw.githubusercontent.com/stormsia/proxy-list/main/socks5.txt) | [`socks5.txt`](socks5.txt) |
 | **📦 All Combined** | `URI` | `528 nodes` | `protocol://host:port` | 代理轮换池、通用备用池 | [**下载纯文本**](https://raw.githubusercontent.com/stormsia/proxy-list/main/working_proxies.txt) | [`working_proxies.txt`](working_proxies.txt) |
 | **🗺️ Enriched Telemetry** | `JSON` | `528 objects` | `[{"ip":"...","country":"DE",...}]` | 地理路由、ASN 定向、SLA 延迟过滤 | [**下载纯文本**](https://raw.githubusercontent.com/stormsia/proxy-list/main/data/proxies.json) | [`data/proxies.json`](data/proxies.json) |
 

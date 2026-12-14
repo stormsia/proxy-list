@@ -639,7 +639,7 @@
     "rtt_handshake_ms": 0,
     "rtt_total_ms": 72983,
     "uptime_pct": 42.209072,
-    "stability_pct": 50.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 507,
     "checks_success": 214,
@@ -772,7 +772,7 @@
     "remark": null,
     "first_seen_at": 1797191005,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220793
   },
   {
     "id": "108.137.124.195:21361:The Netherlands:",
@@ -834,7 +834,7 @@
     "remark": null,
     "first_seen_at": 1796675470,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220793
   },
   {
     "id": "109.199.119.160:80:18 secs ago:",
@@ -928,37 +928,6 @@
     "first_seen_at": 1796959339,
     "last_checked_at": 1797220193,
     "next_check_at": 1797220452
-  },
-  {
-    "id": "115.236.37.105:2411",
-    "ip": "115.236.37.105",
-    "port": 2411,
-    "url": "http://115.236.37.105:2411",
-    "protocol": "http",
-    "has_auth": false,
-    "auth_user": null,
-    "auth_pass": null,
-    "state": "alive",
-    "supports_https": false,
-    "out_ip": "128.14.94.40",
-    "country": "US",
-    "asn": 21859,
-    "asn_org": "ZEN-ECN",
-    "anon": "anonymous",
-    "rtt_tcp_ms": 330,
-    "rtt_handshake_ms": 0,
-    "rtt_total_ms": 3995,
-    "uptime_pct": 14.612326,
-    "stability_pct": 0.0,
-    "stability_window_min": 5,
-    "checks_total": 6036,
-    "checks_success": 882,
-    "dead_strikes": 0,
-    "last_error": null,
-    "remark": null,
-    "first_seen_at": 1795224438,
-    "last_checked_at": 1797220160,
-    "next_check_at": 1797220340
   },
   {
     "id": "116.203.139.209:5678:17 mins ago:",
@@ -1671,7 +1640,7 @@
     "remark": null,
     "first_seen_at": 1797030526,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "13.209.65.136:31:The Netherlands:",
@@ -1981,7 +1950,7 @@
     "remark": null,
     "first_seen_at": 1797056119,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "13.209.65.136:58080:The Netherlands:",
@@ -2136,7 +2105,7 @@
     "remark": null,
     "first_seen_at": 1796591548,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "13.215.184.250:52247:The Netherlands:",
@@ -2291,7 +2260,7 @@
     "remark": null,
     "first_seen_at": 1797021428,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220793
   },
   {
     "id": "13.233.172.115:8443:France:",
@@ -2356,6 +2325,37 @@
     "next_check_at": 1797220541
   },
   {
+    "id": "13.233.172.115:14393:Germany:",
+    "ip": "13.233.172.115",
+    "port": 14393,
+    "url": "http://Germany@13.233.172.115:14393",
+    "protocol": "http",
+    "has_auth": true,
+    "auth_user": "Germany",
+    "auth_pass": null,
+    "state": "alive",
+    "supports_https": false,
+    "out_ip": "13.233.172.115",
+    "country": "IN",
+    "asn": 16509,
+    "asn_org": "AMAZON-02",
+    "anon": "elite",
+    "rtt_tcp_ms": 9260,
+    "rtt_handshake_ms": 0,
+    "rtt_total_ms": 37106,
+    "uptime_pct": 24.444445,
+    "stability_pct": 100.0,
+    "stability_window_min": 5,
+    "checks_total": 45,
+    "checks_success": 11,
+    "dead_strikes": 0,
+    "last_error": null,
+    "remark": null,
+    "first_seen_at": 1797183678,
+    "last_checked_at": 1797220682,
+    "next_check_at": 1797220742
+  },
+  {
     "id": "13.233.172.115:15902:United States:",
     "ip": "13.233.172.115",
     "port": 15902,
@@ -2415,7 +2415,7 @@
     "remark": null,
     "first_seen_at": 1796974847,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220793
   },
   {
     "id": "13.233.172.115:20603:The Netherlands:",
@@ -3562,7 +3562,7 @@
     "remark": null,
     "first_seen_at": 1796965859,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "15.217.214.40:8636:The Netherlands:",
@@ -5413,7 +5413,7 @@
     "rtt_handshake_ms": 4508,
     "rtt_total_ms": 25360,
     "uptime_pct": 38.695652,
-    "stability_pct": 50.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 690,
     "checks_success": 267,
@@ -5702,6 +5702,68 @@
     "first_seen_at": 1796852849,
     "last_checked_at": 1797220163,
     "next_check_at": 1797220343
+  },
+  {
+    "id": "16.51.53.116:26432:The Netherlands:",
+    "ip": "16.51.53.116",
+    "port": 26432,
+    "url": "http://The Netherlands@16.51.53.116:26432",
+    "protocol": "http",
+    "has_auth": true,
+    "auth_user": "The Netherlands",
+    "auth_pass": null,
+    "state": "alive",
+    "supports_https": false,
+    "out_ip": "16.51.53.116",
+    "country": "AU",
+    "asn": 16509,
+    "asn_org": "AMAZON-02",
+    "anon": "elite",
+    "rtt_tcp_ms": 9252,
+    "rtt_handshake_ms": 0,
+    "rtt_total_ms": 37104,
+    "uptime_pct": 34.523808,
+    "stability_pct": 100.0,
+    "stability_window_min": 5,
+    "checks_total": 252,
+    "checks_success": 87,
+    "dead_strikes": 0,
+    "last_error": null,
+    "remark": null,
+    "first_seen_at": 1797092733,
+    "last_checked_at": 1797220682,
+    "next_check_at": 1797220742
+  },
+  {
+    "id": "16.51.53.116:30735:The Netherlands:",
+    "ip": "16.51.53.116",
+    "port": 30735,
+    "url": "http://The Netherlands@16.51.53.116:30735",
+    "protocol": "http",
+    "has_auth": true,
+    "auth_user": "The Netherlands",
+    "auth_pass": null,
+    "state": "alive",
+    "supports_https": false,
+    "out_ip": "16.51.53.116",
+    "country": "AU",
+    "asn": 16509,
+    "asn_org": "AMAZON-02",
+    "anon": "elite",
+    "rtt_tcp_ms": 9265,
+    "rtt_handshake_ms": 0,
+    "rtt_total_ms": 37117,
+    "uptime_pct": 33.858265,
+    "stability_pct": 100.0,
+    "stability_window_min": 5,
+    "checks_total": 508,
+    "checks_success": 172,
+    "dead_strikes": 0,
+    "last_error": null,
+    "remark": null,
+    "first_seen_at": 1796965881,
+    "last_checked_at": 1797220682,
+    "next_check_at": 1797220742
   },
   {
     "id": "16.51.53.116:45386:Germany:",
@@ -6166,7 +6228,7 @@
     "remark": null,
     "first_seen_at": 1797127861,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220810
   },
   {
     "id": "18.157.159.247:421:Germany:",
@@ -6476,7 +6538,7 @@
     "remark": null,
     "first_seen_at": 1797173395,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "18.157.159.247:30008:Sweden:",
@@ -7800,7 +7862,7 @@
     "rtt_handshake_ms": 0,
     "rtt_total_ms": 31687,
     "uptime_pct": 37.07415,
-    "stability_pct": 50.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 499,
     "checks_success": 185,
@@ -8234,7 +8296,7 @@
     "rtt_handshake_ms": 4508,
     "rtt_total_ms": 25345,
     "uptime_pct": 46.268658,
-    "stability_pct": 100.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 67,
     "checks_success": 31,
@@ -8398,7 +8460,7 @@
     "remark": null,
     "first_seen_at": 1797074346,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "18.222.231.188:1081:France:",
@@ -10199,6 +10261,37 @@
     "next_check_at": 1797220359
   },
   {
+    "id": "18.231.126.121:58302:The Netherlands:",
+    "ip": "18.231.126.121",
+    "port": 58302,
+    "url": "http://The Netherlands@18.231.126.121:58302",
+    "protocol": "http",
+    "has_auth": true,
+    "auth_user": "The Netherlands",
+    "auth_pass": null,
+    "state": "alive",
+    "supports_https": false,
+    "out_ip": "18.231.126.121",
+    "country": "BR",
+    "asn": 16509,
+    "asn_org": "AMAZON-02",
+    "anon": "elite",
+    "rtt_tcp_ms": 9251,
+    "rtt_handshake_ms": 0,
+    "rtt_total_ms": 37099,
+    "uptime_pct": 42.51012,
+    "stability_pct": 100.0,
+    "stability_window_min": 5,
+    "checks_total": 247,
+    "checks_success": 105,
+    "dead_strikes": 0,
+    "last_error": null,
+    "remark": null,
+    "first_seen_at": 1797114085,
+    "last_checked_at": 1797220682,
+    "next_check_at": 1797220742
+  },
+  {
     "id": "18.231.126.121:59609:Germany:",
     "ip": "18.231.126.121",
     "port": 59609,
@@ -10227,7 +10320,7 @@
     "remark": null,
     "first_seen_at": 1796623671,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "18.231.214.206:2080",
@@ -10475,7 +10568,7 @@
     "remark": null,
     "first_seen_at": 1796876118,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220810
   },
   {
     "id": "18.231.214.206:10366:The Netherlands:",
@@ -10909,7 +11002,7 @@
     "remark": null,
     "first_seen_at": 1796900508,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220810
   },
   {
     "id": "18.61.230.250:43272:The Netherlands:",
@@ -12800,7 +12893,7 @@
     "remark": null,
     "first_seen_at": 1796903103,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220810
   },
   {
     "id": "3.96.141.200:21383:The Netherlands:",
@@ -12831,7 +12924,7 @@
     "remark": null,
     "first_seen_at": 1796974847,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220830
   },
   {
     "id": "3.96.141.200:21714:Luxembourg:",
@@ -13792,7 +13885,7 @@
     "remark": null,
     "first_seen_at": 1796971290,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220830
   },
   {
     "id": "35.183.29.62:2011:Germany:",
@@ -13916,7 +14009,7 @@
     "remark": null,
     "first_seen_at": 1796779914,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220830
   },
   {
     "id": "35.183.29.62:50121:Austria:",
@@ -14682,7 +14775,7 @@
     "rtt_handshake_ms": 4511,
     "rtt_total_ms": 25359,
     "uptime_pct": 36.39098,
-    "stability_pct": 50.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 665,
     "checks_success": 242,
@@ -14846,7 +14939,7 @@
     "remark": null,
     "first_seen_at": 1797176782,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "40.192.70.191:9053:The Netherlands:",
@@ -14961,7 +15054,7 @@
     "rtt_handshake_ms": 4512,
     "rtt_total_ms": 25356,
     "uptime_pct": 38.484253,
-    "stability_pct": 100.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 2032,
     "checks_success": 782,
@@ -15767,7 +15860,7 @@
     "rtt_handshake_ms": 4506,
     "rtt_total_ms": 25358,
     "uptime_pct": 41.396507,
-    "stability_pct": 50.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 802,
     "checks_success": 332,
@@ -16148,7 +16241,7 @@
     "remark": null,
     "first_seen_at": 1796785509,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "47.129.105.10:47757:The Netherlands:",
@@ -19208,7 +19301,7 @@
     "rtt_handshake_ms": 0,
     "rtt_total_ms": 31684,
     "uptime_pct": 34.27562,
-    "stability_pct": 100.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 283,
     "checks_success": 97,
@@ -19341,7 +19434,7 @@
     "remark": null,
     "first_seen_at": 1797120857,
     "last_checked_at": 1797220209,
-    "next_check_at": 1797220269
+    "next_check_at": 1797220764
   },
   {
     "id": "51.94.221.175:46083:Germany:",
@@ -19806,7 +19899,7 @@
     "remark": null,
     "first_seen_at": 1797062906,
     "last_checked_at": 1797220209,
-    "next_check_at": 1797220269
+    "next_check_at": 1797220764
   },
   {
     "id": "52.214.92.206:6782:Germany:",
@@ -20541,7 +20634,7 @@
     "rtt_handshake_ms": 4508,
     "rtt_total_ms": 25354,
     "uptime_pct": 42.503437,
-    "stability_pct": 50.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 727,
     "checks_success": 309,
@@ -21325,7 +21418,7 @@
     "remark": null,
     "first_seen_at": 1797117483,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220774
   },
   {
     "id": "56.228.13.15:28222:Austria:",
@@ -21595,7 +21688,7 @@
     "rtt_handshake_ms": 0,
     "rtt_total_ms": 49269,
     "uptime_pct": 45.189568,
-    "stability_pct": 50.0,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 4563,
     "checks_success": 2062,
@@ -21759,7 +21852,7 @@
     "remark": null,
     "first_seen_at": 1796911427,
     "last_checked_at": 1797220209,
-    "next_check_at": 1797220269
+    "next_check_at": 1797220764
   },
   {
     "id": "63.180.203.233:9191",
@@ -23557,7 +23650,7 @@
     "remark": null,
     "first_seen_at": 1795224571,
     "last_checked_at": 1797220209,
-    "next_check_at": 1797220269
+    "next_check_at": 1797220764
   },
   {
     "id": "8.212.12.98:80:#:146ms",
@@ -23579,7 +23672,7 @@
     "rtt_handshake_ms": 0,
     "rtt_total_ms": 25339,
     "uptime_pct": 62.01994,
-    "stability_pct": 66.66667,
+    "stability_pct": 0.0,
     "stability_window_min": 5,
     "checks_total": 16248,
     "checks_success": 10077,
@@ -24147,37 +24240,6 @@
     "first_seen_at": 1796888546,
     "last_checked_at": 1797220230,
     "next_check_at": 1797220290
-  },
-  {
-    "id": "195.13.182.211:443",
-    "ip": "195.13.182.211",
-    "port": 443,
-    "url": "socks4://195.13.182.211:443",
-    "protocol": "socks4",
-    "has_auth": false,
-    "auth_user": null,
-    "auth_pass": null,
-    "state": "alive",
-    "supports_https": true,
-    "out_ip": "195.13.182.211",
-    "country": "LV",
-    "asn": 12578,
-    "asn_org": "SIA Tet",
-    "anon": "anonymous",
-    "rtt_tcp_ms": 54,
-    "rtt_handshake_ms": 677,
-    "rtt_total_ms": 1193,
-    "uptime_pct": 17.534859,
-    "stability_pct": 0.0,
-    "stability_window_min": 5,
-    "checks_total": 7602,
-    "checks_success": 1333,
-    "dead_strikes": 0,
-    "last_error": null,
-    "remark": null,
-    "first_seen_at": 1795224446,
-    "last_checked_at": 1797220209,
-    "next_check_at": 1797220746
   },
   {
     "id": "101.36.104.239:10808:JP:",
@@ -24890,7 +24952,7 @@
     "remark": null,
     "first_seen_at": 1796959052,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220764
   },
   {
     "id": "111.119.162.248:10993:Seychelles:",
@@ -26626,7 +26688,7 @@
     "remark": null,
     "first_seen_at": 1795565915,
     "last_checked_at": 1797220209,
-    "next_check_at": 1797220269
+    "next_check_at": 1797220764
   },
   {
     "id": "46.242.19.30:1080:Russia:",
@@ -26688,7 +26750,7 @@
     "remark": null,
     "first_seen_at": 1797025346,
     "last_checked_at": 1797220211,
-    "next_check_at": 1797220271
+    "next_check_at": 1797220830
   },
   {
     "id": "47.247.129.138:1080:India:",
@@ -29168,7 +29230,7 @@
     "remark": null,
     "first_seen_at": 1795603880,
     "last_checked_at": 1797220210,
-    "next_check_at": 1797220270
+    "next_check_at": 1797220774
   },
   {
     "id": "69.87.200.101:20144:United States:",

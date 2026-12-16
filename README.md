@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--16%2004%3A27%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--16%2004%3A28%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Update%20Cycle-Every%20Minute-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@ All proxies in this repository are actively audited and validated by [**Hydra**]
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797395260" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797395330" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -70,19 +70,19 @@ All proxies in this repository are actively audited and validated by [**Hydra**]
 xychart-beta
     title "Round-Trip Time Distribution across Active Nodes"
     x-axis ["< 2s (Fast)", "2s - 5s (Normal)", "5s - 10s (High)", "> 10s (Queue)"]
-    y-axis "Node Count" 0 --> 250
-    bar [137, 142, 174, 150]
+    y-axis "Node Count" 0 --> 200
+    bar [137, 142, 172, 152]
 ```
 
 ### Top Geographic Sources
 | Country | Code | Share | Nodes | Primary Protocols |
 | :--- | :---: | :--- | :---: | :--- |
-| **United States** | `US` | `███░░░░░░░░░░░░░░░` 14.1% | 85 | HTTP, SOCKS5 |
-| **Netherlands** | `NL` | `█░░░░░░░░░░░░░░░░░` 7.1% | 43 | HTTP, SOCKS5 |
-| **Australia** | `AU` | `█░░░░░░░░░░░░░░░░░` 7.0% | 42 | HTTP |
-| **Singapore** | `SG` | `█░░░░░░░░░░░░░░░░░` 6.6% | 40 | HTTP |
+| **United States** | `US` | `███░░░░░░░░░░░░░░░` 14.4% | 87 | HTTP, SOCKS5 |
+| **Netherlands** | `NL` | `█░░░░░░░░░░░░░░░░░` 7.3% | 44 | HTTP, SOCKS5 |
+| **Australia** | `AU` | `█░░░░░░░░░░░░░░░░░` 6.8% | 41 | HTTP |
+| **Singapore** | `SG` | `█░░░░░░░░░░░░░░░░░` 6.5% | 39 | HTTP |
 | **Zimbabwe** | `ZW` | `█░░░░░░░░░░░░░░░░░` 6.0% | 36 | HTTP |
-| **Germany** | `DE` | `█░░░░░░░░░░░░░░░░░` 5.6% | 34 | HTTP, SOCKS5 |
+| **Germany** | `DE` | `█░░░░░░░░░░░░░░░░░` 5.5% | 33 | HTTP, SOCKS5 |
 </details>
 
 ---

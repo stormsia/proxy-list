@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--16%2015%3A16%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--16%2015%3A17%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Цикл%20обновления-Каждую%20минуту-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797434193" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797434260" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,7 +71,7 @@ xychart-beta
     title "Распределение задержки RTT по активным нодам"
     x-axis ["< 2с (Быстрые)", "2с - 5с (Норма)", "5с - 10с (Высокая)", "> 10с (Очередь)"]
     y-axis "Количество нод" 0 --> 190
-    bar [108, 111, 132, 157]
+    bar [107, 111, 132, 158]
 ```
 
 ### Топ географических локаций
@@ -80,8 +80,8 @@ xychart-beta
 | **Соединенные Штаты** | `US` | `██░░░░░░░░░░░░░░░░` 13.2% | 67 | HTTP, SOCKS5 |
 | **Сингапур** | `SG` | `█░░░░░░░░░░░░░░░░░` 8.1% | 41 | HTTP |
 | **Зимбабве** | `ZW` | `█░░░░░░░░░░░░░░░░░` 6.3% | 32 | HTTP |
-| **Нидерланды** | `NL` | `█░░░░░░░░░░░░░░░░░` 5.9% | 30 | HTTP, SOCKS5 |
-| **Израиль** | `IL` | `█░░░░░░░░░░░░░░░░░` 5.9% | 30 | HTTP, SOCKS5 |
+| **Израиль** | `IL` | `█░░░░░░░░░░░░░░░░░` 6.1% | 31 | HTTP, SOCKS5 |
+| **Нидерланды** | `NL` | `█░░░░░░░░░░░░░░░░░` 5.7% | 29 | HTTP, SOCKS5 |
 | **Австралия** | `AU` | `█░░░░░░░░░░░░░░░░░` 5.1% | 26 | HTTP |
 </details>
 

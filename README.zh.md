@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--17%2020%3A35%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--17%2020%3A37%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/更新周期-每分钟-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797539750" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797539826" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,17 +71,17 @@ xychart-beta
     title "活跃节点往返时间 (RTT) 分布"
     x-axis ["< 2秒 (极速)", "2秒 - 5秒 (正常)", "5秒 - 10秒 (较慢)", "> 10秒 (排队)"]
     y-axis "节点数量" 0 --> 250
-    bar [186, 182, 195, 213]
+    bar [185, 181, 195, 215]
 ```
 
 ### 主要地理来源
 | 国家/地区 | 代码 | 占比 | 节点数 | 支持协议 |
 | :--- | :---: | :--- | :---: | :--- |
-| **美国** | `US` | `███░░░░░░░░░░░░░░░` 18.2% | 141 | HTTP, SOCKS5 |
-| **印度** | `IN` | `█░░░░░░░░░░░░░░░░░` 5.5% | 43 | HTTP, SOCKS5 |
+| **美国** | `US` | `███░░░░░░░░░░░░░░░` 18.3% | 142 | HTTP, SOCKS5 |
+| **印度** | `IN` | `█░░░░░░░░░░░░░░░░░` 5.7% | 44 | HTTP, SOCKS5 |
 | **加拿大** | `CA` | `█░░░░░░░░░░░░░░░░░` 5.3% | 41 | HTTP |
 | **墨西哥** | `MX` | `█░░░░░░░░░░░░░░░░░` 5.3% | 41 | HTTP, SOCKS5 |
-| **澳大利亚** | `AU` | `█░░░░░░░░░░░░░░░░░` 5.3% | 41 | HTTP |
+| **澳大利亚** | `AU` | `█░░░░░░░░░░░░░░░░░` 5.2% | 40 | HTTP |
 | **荷兰** | `NL` | `█░░░░░░░░░░░░░░░░░` 5.0% | 39 | HTTP, SOCKS5 |
 </details>
 

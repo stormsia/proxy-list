@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--21%2017%3A12%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--21%2017%3A13%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/更新周期-每分钟-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797873155" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797873237" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,7 +71,7 @@ xychart-beta
     title "活跃节点往返时间 (RTT) 分布"
     x-axis ["< 2秒 (极速)", "2秒 - 5秒 (正常)", "5秒 - 10秒 (较慢)", "> 10秒 (排队)"]
     y-axis "节点数量" 0 --> 25
-    bar [1, 7, 7, 20]
+    bar [1, 7, 6, 21]
 ```
 
 ### 主要地理来源
@@ -79,10 +79,10 @@ xychart-beta
 | :--- | :---: | :--- | :---: | :--- |
 | **墨西哥** | `MX` | `███░░░░░░░░░░░░░░░` 17.1% | 6 | HTTP, SOCKS5 |
 | **中国香港特别行政区** | `HK` | `██░░░░░░░░░░░░░░░░` 8.6% | 3 | HTTP, SOCKS5 |
+| **印度** | `IN` | `██░░░░░░░░░░░░░░░░` 8.6% | 3 | HTTP, SOCKS5 |
 | **津巴布韦** | `ZW` | `██░░░░░░░░░░░░░░░░` 8.6% | 3 | HTTP |
 | **韩国** | `KR` | `█░░░░░░░░░░░░░░░░░` 5.7% | 2 | HTTP, SOCKS5 |
-| **巴西** | `BR` | `█░░░░░░░░░░░░░░░░░` 5.7% | 2 | HTTP |
-| **印度** | `IN` | `█░░░░░░░░░░░░░░░░░` 5.7% | 2 | HTTP, SOCKS5 |
+| **南非** | `ZA` | `█░░░░░░░░░░░░░░░░░` 5.7% | 2 | HTTP |
 </details>
 
 ---

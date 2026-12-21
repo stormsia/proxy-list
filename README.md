@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--21%2017%3A12%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--21%2017%3A13%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Update%20Cycle-Every%20Minute-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@ All proxies in this repository are actively audited and validated by [**Hydra**]
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797873155" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797873237" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,7 +71,7 @@ xychart-beta
     title "Round-Trip Time Distribution across Active Nodes"
     x-axis ["< 2s (Fast)", "2s - 5s (Normal)", "5s - 10s (High)", "> 10s (Queue)"]
     y-axis "Node Count" 0 --> 25
-    bar [1, 7, 7, 20]
+    bar [1, 7, 6, 21]
 ```
 
 ### Top Geographic Sources
@@ -79,10 +79,10 @@ xychart-beta
 | :--- | :---: | :--- | :---: | :--- |
 | **Mexico** | `MX` | `███░░░░░░░░░░░░░░░` 17.1% | 6 | HTTP, SOCKS5 |
 | **Hong Kong SAR China** | `HK` | `██░░░░░░░░░░░░░░░░` 8.6% | 3 | HTTP, SOCKS5 |
+| **India** | `IN` | `██░░░░░░░░░░░░░░░░` 8.6% | 3 | HTTP, SOCKS5 |
 | **Zimbabwe** | `ZW` | `██░░░░░░░░░░░░░░░░` 8.6% | 3 | HTTP |
 | **South Korea** | `KR` | `█░░░░░░░░░░░░░░░░░` 5.7% | 2 | HTTP, SOCKS5 |
-| **Brazil** | `BR` | `█░░░░░░░░░░░░░░░░░` 5.7% | 2 | HTTP |
-| **India** | `IN` | `█░░░░░░░░░░░░░░░░░` 5.7% | 2 | HTTP, SOCKS5 |
+| **South Africa** | `ZA` | `█░░░░░░░░░░░░░░░░░` 5.7% | 2 | HTTP |
 </details>
 
 ---

@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--21%2011%3A29%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--21%2011%3A30%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Цикл%20обновления-Каждую%20минуту-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797852575" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797852652" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,7 +71,7 @@ xychart-beta
     title "Распределение задержки RTT по активным нодам"
     x-axis ["< 2с (Быстрые)", "2с - 5с (Норма)", "5с - 10с (Высокая)", "> 10с (Очередь)"]
     y-axis "Количество нод" 0 --> 250
-    bar [72, 154, 180, 162]
+    bar [71, 153, 180, 164]
 ```
 
 ### Топ географических локаций
@@ -79,8 +79,8 @@ xychart-beta
 | :--- | :---: | :--- | :---: | :--- |
 | **Соединенные Штаты** | `US` | `█░░░░░░░░░░░░░░░░░` 7.7% | 44 | HTTP, SOCKS5 |
 | **Индия** | `IN` | `█░░░░░░░░░░░░░░░░░` 6.2% | 35 | HTTP, SOCKS5 |
-| **Нидерланды** | `NL` | `█░░░░░░░░░░░░░░░░░` 5.6% | 32 | HTTP, SOCKS5 |
 | **Индонезия** | `ID` | `█░░░░░░░░░░░░░░░░░` 5.6% | 32 | HTTP, SOCKS5 |
+| **Нидерланды** | `NL` | `█░░░░░░░░░░░░░░░░░` 5.5% | 31 | HTTP, SOCKS5 |
 | **Зимбабве** | `ZW` | `█░░░░░░░░░░░░░░░░░` 5.1% | 29 | HTTP |
 | **Канада** | `CA` | `█░░░░░░░░░░░░░░░░░` 4.6% | 26 | HTTP, SOCKS5 |
 </details>

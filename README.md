@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22%2001%3A59%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22%2002%3A00%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Update%20Cycle-Every%20Minute-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@ All proxies in this repository are actively audited and validated by [**Hydra**]
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797904772" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797904856" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,7 +71,7 @@ xychart-beta
     title "Round-Trip Time Distribution across Active Nodes"
     x-axis ["< 2s (Fast)", "2s - 5s (Normal)", "5s - 10s (High)", "> 10s (Queue)"]
     y-axis "Node Count" 0 --> 300
-    bar [110, 227, 232, 208]
+    bar [110, 227, 230, 210]
 ```
 
 ### Top Geographic Sources
@@ -79,10 +79,10 @@ xychart-beta
 | :--- | :---: | :--- | :---: | :--- |
 | **United States** | `US` | `██░░░░░░░░░░░░░░░░` 11.6% | 90 | HTTP, SOCKS5 |
 | **Japan** | `JP` | `█░░░░░░░░░░░░░░░░░` 7.2% | 56 | HTTP, SOCKS5 |
-| **India** | `IN` | `█░░░░░░░░░░░░░░░░░` 6.6% | 51 | HTTP, SOCKS5 |
+| **India** | `IN` | `█░░░░░░░░░░░░░░░░░` 6.8% | 53 | HTTP, SOCKS5 |
 | **Ukraine** | `UA` | `█░░░░░░░░░░░░░░░░░` 4.5% | 35 | SOCKS5 |
 | **Zimbabwe** | `ZW` | `█░░░░░░░░░░░░░░░░░` 4.2% | 33 | HTTP |
-| **Canada** | `CA` | `█░░░░░░░░░░░░░░░░░` 4.1% | 32 | HTTP, SOCKS5 |
+| **Australia** | `AU` | `█░░░░░░░░░░░░░░░░░` 4.0% | 31 | HTTP |
 </details>
 
 ---

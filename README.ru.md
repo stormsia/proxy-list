@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22%2007%3A13%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--22%2007%3A15%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Цикл%20обновления-Каждую%20минуту-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1797923639" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1797923726" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -80,7 +80,7 @@ xychart-beta
 | **Индия** | `IN` | `██░░░░░░░░░░░░░░░░` 9.1% | 41 | HTTP, SOCKS5 |
 | **Зимбабве** | `ZW` | `█░░░░░░░░░░░░░░░░░` 8.0% | 36 | HTTP, SOCKS5 |
 | **Украина** | `UA` | `█░░░░░░░░░░░░░░░░░` 6.7% | 30 | SOCKS5 |
-| **Соединенные Штаты** | `US` | `█░░░░░░░░░░░░░░░░░` 5.8% | 26 | HTTP, SOCKS5 |
+| **Соединенные Штаты** | `US` | `█░░░░░░░░░░░░░░░░░` 5.6% | 25 | HTTP, SOCKS5 |
 | **Индонезия** | `ID` | `█░░░░░░░░░░░░░░░░░` 5.6% | 25 | HTTP, SOCKS5 |
 | **Россия** | `RU` | `█░░░░░░░░░░░░░░░░░` 4.2% | 19 | SOCKS5 |
 </details>

@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--24%2022%3A24%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--24%2022%3A25%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/更新周期-每分钟-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1798151062" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1798151131" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -78,11 +78,11 @@ xychart-beta
 | 国家/地区 | 代码 | 占比 | 节点数 | 支持协议 |
 | :--- | :---: | :--- | :---: | :--- |
 | **印度** | `IN` | `██░░░░░░░░░░░░░░░░` 13.1% | 29 | HTTP |
+| **美国** | `US` | `██░░░░░░░░░░░░░░░░` 10.8% | 24 | HTTP, SOCKS5 |
 | **加拿大** | `CA` | `██░░░░░░░░░░░░░░░░` 10.8% | 24 | HTTP |
-| **美国** | `US` | `██░░░░░░░░░░░░░░░░` 10.4% | 23 | HTTP, SOCKS5 |
-| **以色列** | `IL` | `██░░░░░░░░░░░░░░░░` 9.0% | 20 | HTTP |
-| **中国香港特别行政区** | `HK` | `█░░░░░░░░░░░░░░░░░` 6.8% | 15 | HTTP |
-| **日本** | `JP` | `█░░░░░░░░░░░░░░░░░` 4.5% | 10 | HTTP |
+| **以色列** | `IL` | `██░░░░░░░░░░░░░░░░` 8.6% | 19 | HTTP |
+| **中国香港特别行政区** | `HK` | `█░░░░░░░░░░░░░░░░░` 7.2% | 16 | HTTP |
+| **荷兰** | `NL` | `█░░░░░░░░░░░░░░░░░` 4.5% | 10 | HTTP |
 </details>
 
 ---

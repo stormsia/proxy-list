@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--27%2021%3A05%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--27%2021%3A06%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Цикл%20обновления-Каждую%20минуту-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1798405520" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1798405587" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,14 +71,14 @@ xychart-beta
     title "Распределение задержки RTT по активным нодам"
     x-axis ["< 2с (Быстрые)", "2с - 5с (Норма)", "5с - 10с (Высокая)", "> 10с (Очередь)"]
     y-axis "Количество нод" 0 --> 200
-    bar [156, 121, 113, 169]
+    bar [155, 120, 116, 168]
 ```
 
 ### Топ географических локаций
 | Страна | Код | Доля | Ноды | Основные протоколы |
 | :--- | :---: | :--- | :---: | :--- |
 | **Соединенные Штаты** | `US` | `██░░░░░░░░░░░░░░░░` 10.9% | 61 | HTTP, SOCKS5 |
-| **Индия** | `IN` | `██░░░░░░░░░░░░░░░░` 8.8% | 49 | HTTP, SOCKS5 |
+| **Индия** | `IN` | `██░░░░░░░░░░░░░░░░` 8.4% | 47 | HTTP, SOCKS5 |
 | **Зимбабве** | `ZW` | `█░░░░░░░░░░░░░░░░░` 7.3% | 41 | HTTP |
 | **Нидерланды** | `NL` | `█░░░░░░░░░░░░░░░░░` 6.3% | 35 | HTTP, SOCKS5 |
 | **Сингапур** | `SG` | `█░░░░░░░░░░░░░░░░░` 4.7% | 26 | HTTP, SOCKS5 |

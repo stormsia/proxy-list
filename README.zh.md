@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--28%2007%3A53%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--28%2007%3A54%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/更新周期-每分钟-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1798444425" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1798444492" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,7 +71,7 @@ xychart-beta
     title "活跃节点往返时间 (RTT) 分布"
     x-axis ["< 2秒 (极速)", "2秒 - 5秒 (正常)", "5秒 - 10秒 (较慢)", "> 10秒 (排队)"]
     y-axis "节点数量" 0 --> 200
-    bar [167, 141, 108, 63]
+    bar [167, 138, 106, 68]
 ```
 
 ### 主要地理来源
@@ -79,9 +79,9 @@ xychart-beta
 | :--- | :---: | :--- | :---: | :--- |
 | **津巴布韦** | `ZW` | `██░░░░░░░░░░░░░░░░` 8.6% | 41 | HTTP, SOCKS5 |
 | **印度** | `IN` | `█░░░░░░░░░░░░░░░░░` 7.9% | 38 | HTTP, SOCKS4, SOCKS5 |
-| **德国** | `DE` | `█░░░░░░░░░░░░░░░░░` 5.0% | 24 | HTTP, SOCKS5 |
-| **荷兰** | `NL` | `█░░░░░░░░░░░░░░░░░` 5.0% | 24 | HTTP, SOCKS5 |
-| **美国** | `US` | `█░░░░░░░░░░░░░░░░░` 5.0% | 24 | HTTP, SOCKS5 |
+| **德国** | `DE` | `█░░░░░░░░░░░░░░░░░` 5.4% | 26 | HTTP, SOCKS5 |
+| **荷兰** | `NL` | `█░░░░░░░░░░░░░░░░░` 5.2% | 25 | HTTP, SOCKS5 |
+| **美国** | `US` | `█░░░░░░░░░░░░░░░░░` 4.8% | 23 | HTTP, SOCKS5 |
 | **印度尼西亚** | `ID` | `█░░░░░░░░░░░░░░░░░` 4.6% | 22 | HTTP, SOCKS5 |
 </details>
 

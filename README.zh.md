@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--29%2013%3A42%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--29%2014%3A02%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/更新周期-每分钟-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1798551732" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1798552932" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,16 +71,16 @@ xychart-beta
     title "活跃节点往返时间 (RTT) 分布"
     x-axis ["< 2秒 (极速)", "2秒 - 5秒 (正常)", "5秒 - 10秒 (较慢)", "> 10秒 (排队)"]
     y-axis "节点数量" 0 --> 170
-    bar [109, 124, 141, 135]
+    bar [109, 123, 141, 136]
 ```
 
 ### 主要地理来源
 | 国家/地区 | 代码 | 占比 | 节点数 | 支持协议 |
 | :--- | :---: | :--- | :---: | :--- |
-| **美国** | `US` | `██░░░░░░░░░░░░░░░░` 10.2% | 52 | HTTP, SOCKS5 |
+| **美国** | `US` | `██░░░░░░░░░░░░░░░░` 10.4% | 53 | HTTP, SOCKS5 |
 | **印度** | `IN` | `██░░░░░░░░░░░░░░░░` 9.4% | 48 | HTTP, SOCKS5 |
 | **荷兰** | `NL` | `█░░░░░░░░░░░░░░░░░` 6.5% | 33 | HTTP, SOCKS5 |
-| **墨西哥** | `MX` | `█░░░░░░░░░░░░░░░░░` 5.5% | 28 | HTTP, SOCKS5 |
+| **墨西哥** | `MX` | `█░░░░░░░░░░░░░░░░░` 5.3% | 27 | HTTP, SOCKS5 |
 | **日本** | `JP` | `█░░░░░░░░░░░░░░░░░` 4.9% | 25 | HTTP |
 | **加拿大** | `CA` | `█░░░░░░░░░░░░░░░░░` 4.7% | 24 | HTTP, SOCKS5 |
 </details>

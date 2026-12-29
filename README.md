@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--29%2018%3A18%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--29%2018%3A19%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Update%20Cycle-Every%20Minute-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@ All proxies in this repository are actively audited and validated by [**Hydra**]
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1798568313" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1798568384" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -70,8 +70,8 @@ All proxies in this repository are actively audited and validated by [**Hydra**]
 xychart-beta
     title "Round-Trip Time Distribution across Active Nodes"
     x-axis ["< 2s (Fast)", "2s - 5s (Normal)", "5s - 10s (High)", "> 10s (Queue)"]
-    y-axis "Node Count" 0 --> 160
-    bar [132, 96, 92, 87]
+    y-axis "Node Count" 0 --> 150
+    bar [129, 95, 90, 93]
 ```
 
 ### Top Geographic Sources
@@ -80,8 +80,8 @@ xychart-beta
 | **United States** | `US` | `██░░░░░░░░░░░░░░░░` 11.1% | 45 | HTTP, SOCKS5 |
 | **Zimbabwe** | `ZW` | `██░░░░░░░░░░░░░░░░` 11.1% | 45 | HTTP, SOCKS5 |
 | **Canada** | `CA` | `█░░░░░░░░░░░░░░░░░` 7.6% | 31 | HTTP, SOCKS5 |
-| **India** | `IN` | `█░░░░░░░░░░░░░░░░░` 6.9% | 28 | HTTP, SOCKS4, SOCKS5 |
-| **Singapore** | `SG` | `█░░░░░░░░░░░░░░░░░` 5.4% | 22 | HTTP, SOCKS5 |
+| **India** | `IN` | `█░░░░░░░░░░░░░░░░░` 6.6% | 27 | HTTP, SOCKS4, SOCKS5 |
+| **Singapore** | `SG` | `█░░░░░░░░░░░░░░░░░` 5.2% | 21 | HTTP, SOCKS5 |
 | **United Kingdom** | `GB` | `█░░░░░░░░░░░░░░░░░` 4.7% | 19 | HTTP, SOCKS5 |
 </details>
 

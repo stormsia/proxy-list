@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2027--01--01%2014%3A00%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2027--01--01%2014%3A01%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/Цикл%20обновления-Каждую%20минуту-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1798812053" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1798812117" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,17 +71,17 @@ xychart-beta
     title "Распределение задержки RTT по активным нодам"
     x-axis ["< 2с (Быстрые)", "2с - 5с (Норма)", "5с - 10с (Высокая)", "> 10с (Очередь)"]
     y-axis "Количество нод" 0 --> 180
-    bar [151, 134, 94, 114]
+    bar [151, 132, 94, 116]
 ```
 
 ### Топ географических локаций
 | Страна | Код | Доля | Ноды | Основные протоколы |
 | :--- | :---: | :--- | :---: | :--- |
 | **Сингапур** | `SG` | `██░░░░░░░░░░░░░░░░` 12.2% | 60 | HTTP |
-| **Гонконг (САР)** | `HK` | `██░░░░░░░░░░░░░░░░` 8.9% | 44 | HTTP |
-| **Соединенные Штаты** | `US` | `█░░░░░░░░░░░░░░░░░` 6.7% | 33 | HTTP, SOCKS5 |
+| **Гонконг (САР)** | `HK` | `██░░░░░░░░░░░░░░░░` 8.7% | 43 | HTTP |
 | **Индия** | `IN` | `█░░░░░░░░░░░░░░░░░` 6.7% | 33 | HTTP, SOCKS5 |
-| **Нидерланды** | `NL` | `█░░░░░░░░░░░░░░░░░` 4.3% | 21 | HTTP, SOCKS5 |
+| **Соединенные Штаты** | `US` | `█░░░░░░░░░░░░░░░░░` 6.5% | 32 | HTTP, SOCKS5 |
+| **Нидерланды** | `NL` | `█░░░░░░░░░░░░░░░░░` 4.5% | 22 | HTTP, SOCKS5 |
 | **Украина** | `UA` | `█░░░░░░░░░░░░░░░░░` 4.1% | 20 | SOCKS5 |
 </details>
 

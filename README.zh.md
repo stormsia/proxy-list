@@ -8,7 +8,7 @@
 
 
 <!-- Row 1: Repository Lifecycle & Engine Status (All 20px flat-square) -->
-[![Last Update](https://img.shields.io/badge/Last%20Update-2027--01--01%2014%3A00%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
+[![Last Update](https://img.shields.io/badge/Last%20Update-2027--01--01%2014%3A01%20UTC-10b981?style=flat-square&logo=clockify&logoColor=white)](https://github.com/stormsia/proxy-list/commits/main)
 [![Update Frequency](https://img.shields.io/badge/更新周期-每分钟-0284c7?style=flat-square&logo=clockify&logoColor=white)](#-system-architecture)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=flat-square&logo=open-source-initiative&logoColor=white)](LICENSE)
 [![Proxies Checked by Hydra](https://raw.githubusercontent.com/stormsia/hydra/main/assets/badges/proxies-checked-by-hydra.svg)](https://github.com/stormsia/hydra)
@@ -48,7 +48,7 @@
 
 <br/>
 
-<img src="assets/telemetry-overview.svg?t=1798812053" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
+<img src="assets/telemetry-overview.svg?t=1798812117" alt="Live Hydra Proxy Pool Telemetry" width="100%" />
 
 <br/>
 
@@ -71,17 +71,17 @@ xychart-beta
     title "活跃节点往返时间 (RTT) 分布"
     x-axis ["< 2秒 (极速)", "2秒 - 5秒 (正常)", "5秒 - 10秒 (较慢)", "> 10秒 (排队)"]
     y-axis "节点数量" 0 --> 180
-    bar [151, 134, 94, 114]
+    bar [151, 132, 94, 116]
 ```
 
 ### 主要地理来源
 | 国家/地区 | 代码 | 占比 | 节点数 | 支持协议 |
 | :--- | :---: | :--- | :---: | :--- |
 | **新加坡** | `SG` | `██░░░░░░░░░░░░░░░░` 12.2% | 60 | HTTP |
-| **中国香港特别行政区** | `HK` | `██░░░░░░░░░░░░░░░░` 8.9% | 44 | HTTP |
-| **美国** | `US` | `█░░░░░░░░░░░░░░░░░` 6.7% | 33 | HTTP, SOCKS5 |
+| **中国香港特别行政区** | `HK` | `██░░░░░░░░░░░░░░░░` 8.7% | 43 | HTTP |
 | **印度** | `IN` | `█░░░░░░░░░░░░░░░░░` 6.7% | 33 | HTTP, SOCKS5 |
-| **荷兰** | `NL` | `█░░░░░░░░░░░░░░░░░` 4.3% | 21 | HTTP, SOCKS5 |
+| **美国** | `US` | `█░░░░░░░░░░░░░░░░░` 6.5% | 32 | HTTP, SOCKS5 |
+| **荷兰** | `NL` | `█░░░░░░░░░░░░░░░░░` 4.5% | 22 | HTTP, SOCKS5 |
 | **乌克兰** | `UA` | `█░░░░░░░░░░░░░░░░░` 4.1% | 20 | SOCKS5 |
 </details>
 
